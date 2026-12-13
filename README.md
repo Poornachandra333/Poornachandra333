@@ -54,12 +54,13 @@ A full-stack event platform with authenticated booking workflows, ticket invento
 - Implemented transactional booking and cancellation workflows with guarded atomic ticket reservation and request-key idempotency.
 - Integrated Kafka for asynchronous booking-related event processing and Redis for caching.
 - Built an AI assistant using Spring AI with context-aware tool calling for event discovery and booking-related queries.
-- Improved event-search data fetching with JPA EntityGraph, configured Hibernate batch fetching, and moved embedding-profile filtering into the repository query.
-- Preserved booking inventory and idempotency safeguards while making the data-access improvements.
+- Improved paginated event-search data fetching with Spring Data JPA `@EntityGraph` to fetch the required to-one venue association alongside event results.
+- Configured Hibernate lazy batch fetching with a batch size of 32 to support grouped initialization of eligible lazy associations.
+- Preserved booking inventory and idempotency safeguards while implementing these data-access changes.
 
 [Repository](https://github.com/Poornachandra333/EventEase)
 
-*Performance optimizations are documented at implementation level; benchmark-based percentage gains are not claimed until reproducible before-and-after measurements are available.*
+*The event-search and Hibernate batch-fetching changes are published on a feature branch. Reproducible before-and-after performance benchmarks have not yet been collected; no percentage gains are claimed.*
 
 ### [LeetCode Solutions](https://github.com/Poornachandra333/LeetCode-Problems)
 **Algorithmic Problem Solving** · Java · Data Structures · Algorithms

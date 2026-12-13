@@ -2,9 +2,9 @@
 
 # Poorna Chandra Rao
 
-### Java Backend Developer | Spring Boot | Microservices | Data Structures & Algorithms
+**Java Backend Developer | Spring Boot | REST APIs | Microservices**
 
-I build backend applications with Java and Spring Boot, explore distributed-system design, and strengthen my engineering fundamentals through hands-on projects and problem solving.
+Building backend applications with Java, Spring Boot, and practical distributed-system concepts.
 
 <p>
   <a href="https://www.linkedin.com/in/poorna-chandra-rao-rikki-9699892a4/">LinkedIn</a> •
@@ -18,42 +18,46 @@ I build backend applications with Java and Spring Boot, explore distributed-syst
 
 ## About
 
-I am a Computer Science and Engineering undergraduate at **Aditya College of Engineering and Technology**, expected to graduate in **2027**. My primary focus is Java backend development, building secure REST APIs, and understanding how independently developed services communicate and operate.
+Computer Science and Engineering undergraduate at **Aditya College of Engineering and Technology**, expected to graduate in **2027**. Focused on Java backend development, secure REST APIs, database access, and understanding how services communicate.
 
 - **Primary language:** Java 21
 - **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs
-- **Data & infrastructure:** MySQL, Docker, Kafka, Redis
+- **Databases & infrastructure:** MySQL, Redis, Kafka, Docker
 - **Problem solving:** 750+ LeetCode problems solved
-- **Currently exploring:** Microservices communication, messaging, observability, resilience patterns, and Spring AI
+- **Currently learning:** Microservices communication, resilience, observability, and Spring AI
 
 ## Featured Projects
 
 ### [ParcelFlow](https://github.com/Poornachandra333/ParcelFlow)
-**Distributed Logistics & Shipment-Tracking Platform**
+**Logistics & Shipment-Tracking Platform**
 
-A portfolio project built around independently deployable Spring Boot services and role-specific web portals.
+A multi-service logistics application with separate customer, administrator, and delivery-partner portals.
 
-- Implemented service boundaries for identity, shipment booking, pricing, dispatch, tracking, accountability, notifications, and API routing.
-- Added JWT-based authentication, role-based authorization, and ownership checks.
-- Used independently owned MySQL schemas and Flyway migrations for stateful services.
-- Containerized the services and portals with Dockerfiles and Docker Compose.
+- Built service boundaries for identity, shipment, pricing, dispatch, tracking, accountability, notifications, and API routing.
+- Implemented JWT authentication, role-based authorization, and resource-ownership checks.
+- Used MySQL and Flyway for persistent service data and schema migrations.
+- Containerized backend services and frontend portals with Docker Compose.
 
-**Tech:** Java 21 · Spring Boot 3.5 · Spring Security · MySQL 8 · Flyway · Docker · Docker Compose · React
+**Tech:** Java 21 · Spring Boot · Spring Security · MySQL · Flyway · Docker · React
 
 ### [EventEase](https://github.com/Poornachandra333/EventEase)
 **Event Booking Platform with an AI Assistant**
 
 A full-stack event booking application with a Spring Boot backend and React frontend.
 
-- Built authentication and role-based access using Spring Security and JWT.
-- Implemented event discovery, ticket inventory, and booking workflows.
-- Worked with Redis caching, Kafka-based asynchronous processing, and API rate limiting.
-- Integrated a Spring AI assistant with tool calling for event and booking-related queries.
+**Backend engineering & optimization work**
+- Addressed an event-search N+1 query risk using JPA `@EntityGraph` to fetch the venue with paginated results.
+- Configured Hibernate batch fetching (`default_batch_fetch_size=32`) to reduce repeated lazy-loading round trips.
+- Moved AI knowledge-chunk filtering to the repository query using the active embedding profile.
+- Preserved atomic ticket inventory reservation and idempotent booking handling.
+- Used Redis caching and Kafka-based asynchronous event processing.
 
-**Tech:** Java 21 · Spring Boot · Spring Security · MySQL · Redis · Kafka · Spring AI · React
+**Tech:** Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · Redis · Kafka · Spring AI · React
+
+*Performance percentages are not stated because before-and-after load-test benchmarks have not yet been recorded.*
 
 ### [LeetCode Solutions](https://github.com/Poornachandra333/LeetCode-Problems)
-A collection of Java solutions covering data structures, algorithms, and common interview problem-solving patterns.
+Java solutions covering data structures, algorithms, and common interview problem-solving patterns.
 
 **Tech:** Java · Data Structures · Algorithms
 
@@ -64,10 +68,10 @@ A collection of Java solutions covering data structures, algorithms, and common 
 | Languages | Java, SQL, Python |
 | Backend | Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs |
 | Databases | MySQL |
-| Messaging & Caching | Apache Kafka, Redis |
-| Tools | Docker, Docker Compose, Maven, Git, GitHub |
+| Messaging & caching | Apache Kafka, Redis |
+| Tools | Git, GitHub, Maven, Docker, Docker Compose |
 | AI | Spring AI, tool calling |
-| Engineering concepts | Microservices, JWT, RBAC, API design, resilience, distributed systems |
+| Concepts | Microservices, JWT, RBAC, API design, idempotency, caching, resilience |
 
 ## Experience
 
@@ -91,7 +95,7 @@ Expected graduation: **2027** · CGPA: **8.25 / 10**
 - **1600+** contest rating
 - Practicing arrays, strings, hashing, binary search, trees, graphs, recursion, and dynamic programming.
 
-[View my LeetCode profile](https://leetcode.com/u/poornachandra5/)
+[View LeetCode profile](https://leetcode.com/u/poornachandra5/)
 
 ## Connect
 
